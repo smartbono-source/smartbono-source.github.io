@@ -1,0 +1,22 @@
+/* 정책 문서 3종 공통 모양(무채색, 폰 우선, 다크 모드). */
+:root { color-scheme: light dark; --bg:#f9f8f6; --card:#ffffff; --ink:#18181b; --sub:#71717a; --line:#e4e4e7; --mark:#fde68a; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121316; --card:#1c1d22; --ink:#f4f4f5; --sub:#a1a1aa; --line:#34353b; --mark:#854d0e; }
+}
+* { box-sizing: border-box; }
+body { margin:0; padding:24px 12px; background:var(--bg); color:var(--ink);
+  font-family: -apple-system, "Segoe UI", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  line-height:1.75; word-break:keep-all; overflow-wrap:anywhere; }
+main { max-width:760px; margin:0 auto; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 20px; }
+h1 { margin:0 0 4px; font-size:1.5rem; line-height:1.4; }
+h2 { margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--line); font-size:1.12rem; }
+h3 { margin:20px 0 6px; font-size:1rem; }
+.meta { color:var(--sub); font-size:.92rem; margin:0; }
+ul, ol { padding-left:1.3em; }
+.table { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:.9rem; }
+th, td { border:1px solid var(--line); padding:8px 9px; text-align:left; vertical-align:top; }
+.box { border:1px solid var(--ink); border-radius:12px; padding:12px 14px; }
+a { color:var(--ink); }
+/* 아직 안 정한 곳. 게시하기 전에 모두 없애야 한다. */
+.todo { background:var(--mark); border-radius:4px; padding:0 4px; font-weight:700; }
